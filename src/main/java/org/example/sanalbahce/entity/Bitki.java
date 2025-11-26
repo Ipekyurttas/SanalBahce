@@ -26,15 +26,9 @@ public class Bitki {
     @Column(name = "sulama_miktari_lt")
     private Double sulamaMiktariLt;
 
-    // Sulama tarihi geçmiş mi kontrolü için geçici alan (Veritabanında tutulmaz)
     @Transient
     private Boolean sulamaGeciktimi;
 
-    // ----------------------------------------------------
-    // Lombok kaldırıldığı için zorunlu eklenen metotlar
-    // ----------------------------------------------------
-
-    // Varsayılan (no-arg) kurucu metot (JPA için zorunludur)
     public Bitki() {
     }
 
